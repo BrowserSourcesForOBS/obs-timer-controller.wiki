@@ -7,10 +7,10 @@ ___
 - **[Introduction](Introduction)**
 - **[Installation](Installation)**
 - **[Browser Sources](Browser%20Sources)**
-  - **CLOCKS**
-  - **TIMERS**
-  - **TIME UNTIL...**
-  - **EXTENSIBLE TWITCH**
-  - **CURRENT TIME**
-- **Translations**
-- **Developers**
+  - **[CLOCKS](Browser%20Sources/CLOCKS)**
+  - **[TIMERS](Browser%20Sources/TIMERS)**
+  - **[TIME UNTIL...](Browser%20Sources/TIME%20UNTIL...)**
+  - **[EXTENSIBLE TWITCH](Browser%20Sources/EXTENSIBLE%20TWITCH)**
+  - **[CURRENT TIME](Browser%20Sources/CURRENT%20TIME)**
+- **[Translations](Translations)**
+- **[Developers](Developers)**
