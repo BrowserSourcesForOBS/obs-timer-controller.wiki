@@ -26,8 +26,8 @@ ___
 
 Currently, the following types of sources are available:
 
-- **[CLOCKS](Browser%20Sources/CLOCKS)**
-- **[TIMERS](Browser%20Sources/TIMERS)**
-- **[TIME UNTIL...](Browser%20Sources/TIME%20UNTIL...)**
-- **[EXTENSIBLE TWITCH](Browser%20Sources/EXTENSIBLE%20TWITCH)**
-- **[CURRENT TIME](Browser%20Sources/CURRENT%20TIME)**
+- **[CLOCKS](CLOCKS)**
+- **[TIMERS](TIMERS)**
+- **[TIME UNTIL...](TIME%20UNTIL...)**
+- **[EXTENSIBLE TWITCH](EXTENSIBLE%20TWITCH)**
+- **[CURRENT TIME](CURRENT%20TIME)**
