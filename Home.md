@@ -4,9 +4,9 @@ This is the documentation for the repository, where you will find detailed infor
 
 ___
 
-- **Introduction**
-- **Installation**
-- **Browser Sources**
+- **[Introduction](Introduction)**
+- **[Installation](Installation)**
+- **[Browser Sources](Browser%20Sources)**
   - **CLOCKS**
   - **TIMERS**
   - **TIME UNTIL...**
