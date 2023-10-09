@@ -1,6 +1,9 @@
 **[HOME](HOME)**
 - **[Introduction](Introduction)**
 - **[Installation](Installation)**
+- **[Recommendations](Recommendations)**
+  - **[DECKS](DECKS)**
+  - **[APPs](APPs)**
 - **[Browser Sources](Browser%20Sources)**
   - **[CLOCKS](CLOCKS)**
   - **[TIMERS](TIMERS)**
