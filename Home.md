@@ -1,5 +1,3 @@
-# :house: Home
-
 ## Welcome to the Documentation
 
 This is the documentation for the repository, where you will find detailed information about the project. To make navigation easier, we have organized the wiki in a structured manner. Below, you can see a preview of the structure:
