@@ -16,7 +16,7 @@ Here's what these options do:
 ## Control from the Browser
 
 <div align="center">
-<img src="https://i.imgur.com/WbiUB6b.png" alt="Control-Cdown" style="vertical-align:middle">
+<img src="https://i.imgur.com/kEbZMct.png" alt="Control-Cdown" style="vertical-align:middle">
 </div>
 
 This new window has the following options:
