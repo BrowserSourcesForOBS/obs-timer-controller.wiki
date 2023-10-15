@@ -1,4 +1,4 @@
-> **⚠ ATTENTION:**<br>
+> [!IMPORTANT]
 > This project has been developed in a Windows environment and has not yet been tested on Linux or Mac systems.<br>
 > Currently, we are experiencing issues in creating the compressed file for the Mac executable.
 
