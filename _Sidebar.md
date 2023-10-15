@@ -5,8 +5,8 @@
   - **[DECKS](DECKS)**
   - **[APPs](APPs)**
 - **[Browser Sources](Browser%20Sources)**
-  - **[CLOCKS](CLOCKS)**
-  - **[TIMERS](TIMERS)**
+  - **[CHRONOMETERS](CHRONOMETERS)**
+  - **[COUNTDOWNS](COUNTDOWNS)**
   - **[TIME UNTIL...](TIME%20UNTIL...)**
   - **[EXTENSIBLE TWITCH](EXTENSIBLE%20TWITCH)**
   - **[CURRENT TIME](CURRENT%20TIME)**

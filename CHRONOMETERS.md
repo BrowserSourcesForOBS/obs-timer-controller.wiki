@@ -3,7 +3,7 @@
 These are the main options for this browser source in the main window:
 
 <div align="center">
-<img src="https://i.imgur.com/3TPhxy3.png" alt="Crono" style="vertical-align:middle">
+<img src="https://i.imgur.com/Z3OIXhU.png" alt="Crono" style="vertical-align:middle">
 </div>
 
 Here's what these options do:
@@ -16,7 +16,7 @@ Here's what these options do:
 ## Control from the Browser
 
 <div align="center">
-<img src="https://i.imgur.com/WjPBwUG.png" alt="Control-Crono" style="vertical-align:middle">
+<img src="https://i.imgur.com/6KoLLYC.png" alt="Control-Crono" style="vertical-align:middle">
 </div>
 
 This new window has the following options:

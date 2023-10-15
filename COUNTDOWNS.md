@@ -3,7 +3,7 @@
 These are the primary options for this browser source in the main window:
 
 <div align="center">
-<img src="https://i.imgur.com/VK0FClg.png" alt="Cdown" style="vertical-align:middle">
+<img src="https://i.imgur.com/hvsEy2M.png" alt="Cdown" style="vertical-align:middle">
 </div>
 
 Here's what these options do:
@@ -16,7 +16,7 @@ Here's what these options do:
 ## Control from the Browser
 
 <div align="center">
-<img src="https://i.imgur.com/kEbZMct.png" alt="Control-Cdown" style="vertical-align:middle">
+<img src="https://i.imgur.com/ijbEzNg.png" alt="Control-Cdown" style="vertical-align:middle">
 </div>
 
 This new window has the following options:

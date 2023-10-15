@@ -3,19 +3,19 @@
 When you run the program for the first time, this window will automatically open in your web browser.
 
 <div align="center">
-<img src="https://i.imgur.com/W5yDgDb.png" alt="First Execution" style="vertical-align:middle">
+<img src="https://i.imgur.com/oUKORZa.png" alt="First Execution" style="vertical-align:middle">
 </div>
 
 You can add as many sources as you need by clicking the respective button for each available type:
 
 <div align="center">
-<img src="https://i.imgur.com/G6bkYYz.png" alt="Add Source" style="vertical-align:middle">
+<img src="https://i.imgur.com/AMWpqr6.png" alt="Add Source" style="vertical-align:middle">
 </div>
 
 This is how the information will appear on the main page once you've added a source.
 
 <div align="center">
-<img src="https://i.imgur.com/qysaDB5.png" alt="Added Sources" style="vertical-align:middle">
+<img src="https://i.imgur.com/lczrRdk.png" alt="Added Sources" style="vertical-align:middle">
 </div>
 
 For each of these sources, we will describe all their capabilities, as each one has unique features.
@@ -26,8 +26,8 @@ ___
 
 Currently, the following types of sources are available:
 
-- **[CLOCKS](CLOCKS)**
-- **[TIMERS](TIMERS)**
+- **[CHRONOMETERS](CHRONOMETERS)**
+- **[COUNTDOWNS](COUNTDOWNS)**
 - **[TIME UNTIL...](TIME%20UNTIL...)**
 - **[EXTENSIBLE TWITCH](EXTENSIBLE%20TWITCH)**
 - **[CURRENT TIME](CURRENT%20TIME)**

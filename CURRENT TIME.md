@@ -3,7 +3,7 @@
 These are the primary options for this browser source in the main window:
 
 <div align="center">
-<img src="https://i.imgur.com/frxPBxQ.png" alt="Time" style="vertical-align:middle">
+<img src="https://i.imgur.com/NWKjKIz.png" alt="Time" style="vertical-align:middle">
 </div>
 
 Here's what these options do:
@@ -16,7 +16,7 @@ Here's what these options do:
 ## Control from the Browser
 
 <div align="center">
-<img src="https://i.imgur.com/bblOthd.png" alt="Control-Time" style="vertical-align:middle">
+<img src="https://i.imgur.com/F2UsFLq.png" alt="Control-Time" style="vertical-align:middle">
 </div>
 
 This new window has the following options:

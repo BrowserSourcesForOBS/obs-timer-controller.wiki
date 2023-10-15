@@ -3,7 +3,7 @@
 These are the primary options for this browser source in the main window:
 
 <div align="center">
-<img src="https://i.imgur.com/bAfrR58.png" alt="Cdowntime" style="vertical-align:middle">
+<img src="https://i.imgur.com/Jg28EyO.png" alt="Cdowntime" style="vertical-align:middle">
 </div>
 
 Here's what these options do:
@@ -16,7 +16,7 @@ Here's what these options do:
 ## Control from the Browser
 
 <div align="center">
-<img src="https://i.imgur.com/BPz7bCK.png" alt="Control-Cdowntime" style="vertical-align:middle">
+<img src="https://i.imgur.com/2S9Wkkv.png" alt="Control-Cdowntime" style="vertical-align:middle">
 </div>
 
 This new window has the following options:
