@@ -8,7 +8,7 @@
   - **[CHRONOMETERS](CHRONOMETERS)**
   - **[COUNTDOWNS](COUNTDOWNS)**
   - **[TIME UNTIL...](TIME%20UNTIL...)**
-  - **[EXTENSIBLE TWITCH](EXTENSIBLE%20TWITCH)**
+  - **[STREAM EXTENSIBLE](STREAM%20EXTENSIBLE)**
   - **[CURRENT TIME](CURRENT%20TIME)**
 - **[Translations](Translations)**
 - **[Developers](Developers)**
