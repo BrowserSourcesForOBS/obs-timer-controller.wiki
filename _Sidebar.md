@@ -2,8 +2,16 @@
 - **[Introduction](Introduction)**
 - **[Installation](Installation)**
 - **[Recommendations](Recommendations)**
-  - **[DECKS](DECKS)**
-  - **[APPs](APPs)**
+  <details>
+    <summary>
+      [Show/Hide] <a href="DECKS"><b>DECKS</b></a>
+    </summary>
+  </details>
+  <details>
+    <summary>
+      [Show/Hide] <a href="APPs"><b>APPs</b></a>
+    </summary>
+  </details>
 - **[Browser Sources](Browser%20Sources)**
   - **[CHRONOMETERS](CHRONOMETERS)**
   - **[COUNTDOWNS](COUNTDOWNS)**
