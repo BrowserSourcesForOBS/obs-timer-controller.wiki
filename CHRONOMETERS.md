@@ -36,9 +36,9 @@ This new window has the following options:
 
 _*You can suggest more time formats by making a request at: [Feature Request](https://github.com/BrowserSourcesForOBS/obs-timer-controller/issues/new?assignees=&labels=suggestion&projects=&template=feature_request.yaml&title=%5BSUGGESTION%5D+Your+feature+request+title 'Get started')_
 
-## Control via Websockets Sending
+## Control via WebSockets Sending
 
-There are several available websockets that can be used with StreamDeck or similar applications. In these URLs, you need to replace `{PORT}`, which is the connection port defined in the code (by default, it's set to `3000`).
+There are several available WebSockets that can be used with StreamDeck or similar applications. In these URLs, you need to replace `{PORT}`, which is the connection port defined in the code (by default, it's set to `3000`).
 
 Following the examples provided on this Wiki page, we'll use `crono01`. However, you can modify the URL for other sources if needed.
 

@@ -2,7 +2,7 @@
 
 This code allows you to create timers, countdowns, countdowns to a specific time, and display the current time. Each of these features comes with a browser source for OBS, which you can preview in your browser and configure to your needs.
 
-One of the additional functions of this repository is the ability to modify the timers through events sent from a StreamDeck or a similar tool using websockets.
+One of the additional functions of this repository is the ability to modify the timers through events sent from a StreamDeck or a similar tool using WebSockets.
 
 ## About the Code
 
