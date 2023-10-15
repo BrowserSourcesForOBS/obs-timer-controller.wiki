@@ -45,14 +45,14 @@ _*You can suggest more time formats by making a request at: [Feature Request](ht
 
 Several websockets are available for use with StreamDeck or similar applications. In these URLs, you need to replace `{PORT}`, which is the connection port defined in the code (by default, it's set to `3000`).
 
-Following the examples provided on this Wiki page, we'll use `cdown01`. However, you can modify the URL for other sources if needed.
+Following the examples provided on this Wiki page, we'll use `extensible01`. However, you can modify the URL for other sources if needed.
 
-- `localhost:{PORT}/cdown01/control&start` -> Initiates the timer. Does not pause it.
-- `localhost:{PORT}/cdown01/control&pause` -> Pauses the timer. Does not resume it.
-- `localhost:{PORT}/cdown01/control&startpause` -> Simulates pressing the `Start/Pause` button.
-- `localhost:{PORT}/cdown01/control&reset` -> Simulates pressing the `Reset` button.
-- `localhost:{PORT}/cdown01/control&addtime={ttxx}` -> Adds time to the timer.
-- `localhost:{PORT}/cdown01/control&subtime={ttxx}` -> Subtracts time from the timer.
+- `localhost:{PORT}/extensible01/control&start` -> Initiates the timer. Does not pause it.
+- `localhost:{PORT}/extensible01/control&pause` -> Pauses the timer. Does not resume it.
+- `localhost:{PORT}/extensible01/control&startpause` -> Simulates pressing the `Start/Pause` button.
+- `localhost:{PORT}/extensible01/control&reset` -> Simulates pressing the `Reset` button.
+- `localhost:{PORT}/extensible01/control&addtime={ttxx}` -> Adds time to the timer.
+- `localhost:{PORT}/extensible01/control&subtime={ttxx}` -> Subtracts time from the timer.
   - `{ttxx}` should be replaced with the desired time and its unit for addition or subtraction.
   Available time units include:
     - `y` -> year
@@ -66,6 +66,6 @@ Following the examples provided on this Wiki page, we'll use `cdown01`. However,
   
   For example:
 
-  `localhost:{PORT}/cdown01/control&addtime=1m`
+  `localhost:{PORT}/extensible01/control&addtime=1m`
 
-  `localhost:{PORT}/cdown01/control&subtime=60s`
+  `localhost:{PORT}/extensible01/control&subtime=60s`

@@ -6,6 +6,10 @@
     <summary>
       [Show/Hide] <a href="DECKS"><b>DECKS</b></a>
     </summary>
+    <ul>
+      <li>Stream Deck (Elgato)</li>
+      <li><a href="Macro%20Deck">Macro Deck</a></li>
+    </ul>
   </details>
   <details>
     <summary>
