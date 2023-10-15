@@ -23,7 +23,7 @@ This new window has the following options:
 
 - **Two control buttons** -> `Start/Pause` and `Reset` that pause, resume, and reset the timer.
 - **A row to add time** -> A row of buttons with predefined times to add to the timer.
-- **An initial time editor** -> An editor to set the initial time you want to define for the browser source.
+- **An initial time editor** -> An editor to set the initial time you want to define for the browser source. **Note that if you wish to update this value in the browser source, you'll need to click on the `Reset` button.**
 - **A row to subtract time** -> A row of buttons with predefined times to subtract from the timer.
 - **A message editor** -> An editor for the message that will appear when the timer expires. If not defined, it will display the time at 0 in the selected format.
 - **A format selector*** -> The ability to change the format in which the timer is displayed in the browser source. Please note the following meanings:

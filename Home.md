@@ -16,4 +16,5 @@ ___
   - **[STREAM EXTENSIBLE](STREAM%20EXTENSIBLE)**
   - **[CURRENT TIME](CURRENT%20TIME)**
 - **[Translations](Translations)**
+- **[Suggestions](Suggestions)**
 - **[Developers](Developers)**

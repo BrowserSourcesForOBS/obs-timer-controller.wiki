@@ -6,6 +6,18 @@ When you run the program for the first time, this window will automatically open
 <img src="https://i.imgur.com/oUKORZa.png" alt="First Execution" style="vertical-align:middle">
 </div>
 
+In the top bar of this window, you will find the following buttons:
+
+<div align="center">
+<img src="https://i.imgur.com/j50efPn.png" alt="Topbar" style="vertical-align:middle">
+</div>
+
+- **X** -> Closes the window and stops the program's execution.
+- **GitHub** -> Takes you to the **GitHub** repository.
+- **Documentation** -> Redirects you to the project's **Wiki** page.
+- **Current Version and New Versions** -> Displays the current version of the code you are using. **If a new version is available, you will see a green button to the right of the current version to download it.**
+
+
 You can add as many sources as you need by clicking the respective button for each available type:
 
 <div align="center">
