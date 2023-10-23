@@ -6,6 +6,7 @@ ___
 
 - **[Introduction](Introduction)**
 - **[Installation](Installation)**
+- **[Configuration](Configuration)**
 - **[Recommendations](Recommendations)**
   <details>
     <summary>
