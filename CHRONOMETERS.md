@@ -38,7 +38,7 @@ _*You can suggest more time formats by making a request at: [Feature Request](ht
 
 ## Control via WebSockets Sending
 
-There are several available WebSockets that can be used with StreamDeck or similar applications. In these URLs, you need to replace `{PORT}`, which is the connection port defined in the code (by default, it's set to `3000`).
+There are several available WebSockets that can be used with StreamDeck or similar applications. In these URLs, you need to replace `{PORT}`, which is the connection port defined in the code (by default, it's set to `5001`).
 
 Following the examples provided on this Wiki page, we'll use `crono01`. However, you can modify the URL for other sources if needed.
 
